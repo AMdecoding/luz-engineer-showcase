@@ -1,7 +1,7 @@
 # LUZ Engineer
 
 **AI-Assisted Audio Engineering & DAW Automation**  
-**Independent software project · Amine Mahlah · Active development**
+**Independent software project · Amine M. · Active development**
 
 > A desktop assistant exploring safe automation of digital audio workstation workflows and evidence-based audio analysis. This is a public technical showcase; the proprietary application source code is not published.
 
