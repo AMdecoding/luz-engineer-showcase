@@ -1,7 +1,7 @@
 # LUZ Engineer
 
 **AI-Assisted Audio Engineering & DAW Automation**  
-*Independent software project by Amine Mahlah*
+*Independent software project by Amine M.*
 
 ## Overview
 
@@ -58,4 +58,4 @@ Additional technical details and demonstrations may be shared upon request.
 
 ## Contact
 
-**Amine Mahlah**
+**Amine M.**
